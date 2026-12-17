@@ -1,6 +1,6 @@
 {
-  "latest_capture_utc": "2026-12-17T07:16:36+00:00",
-  "latest_asset_name": "capture-20261217T071636Z-3d90c67e.tar.gz",
+  "latest_capture_utc": "2026-12-17T18:26:17+00:00",
+  "latest_asset_name": "capture-20261217T182617Z-8c682e28.tar.gz",
   "source": "P3 GitHub Release filename inventory (build re-verifies SHA-256)",
   "trigger_mode": "scheduled-Git-push",
   "note": "Trigger metadata only. No station data committed, no validated ML prediction."
